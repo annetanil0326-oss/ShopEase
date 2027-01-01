@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450" width="600" height="450" role="img">
+  <defs>
+    <radialGradient id="studio" cx="50%" cy="42%" r="68%">
+      <stop offset="0%" stop-color="#FAFBF9"/>
+      <stop offset="100%" stop-color="#F2F4F2"/>
+    </radialGradient>
+    <linearGradient id="plinth" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.72"/>
+      <stop offset="100%" stop-color="#DFE3DF" stop-opacity="0.55"/>
+    </linearGradient>
+    <filter id="softShadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="16" stdDeviation="12" flood-color="#1A241E" flood-opacity="0.12"/>
+    </filter>
+    <filter id="lightShadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="8" stdDeviation="6" flood-color="#1A241E" flood-opacity="0.10"/>
+    </filter>
+  </defs>
+  <rect width="600" height="450" fill="url(#studio)"/>
+  <ellipse cx="300" cy="368" rx="190" ry="20" fill="#1C2820" opacity="0.06"/>
+  <rect x="85" y="346" width="430" height="22" rx="4" fill="url(#plinth)"/>
+  <rect x="85" y="346" width="430" height="2" fill="#FFFFFF" opacity="0.9"/>
+  <g filter="url(#softShadow)">
+    
+    <path d="M214 84 L386 84 L394 114 L382 344 L318 344 L300 166 L282 344 L218 344 L206 114 Z" fill="#2B3130"/>
+    <rect x="214" y="84" width="172" height="24" rx="2" fill="#1E2322"/>
+    <path d="M286 98 Q300 124 276 144" fill="none" stroke="#E5E3DC" stroke-width="2.5" stroke-linecap="round"/>
+    <path d="M314 98 Q300 124 324 144" fill="none" stroke="#E5E3DC" stroke-width="2.5" stroke-linecap="round"/>
+    <path d="M238 118 L244 332" stroke="#3D4644" stroke-width="1.5" opacity="0.7"/>
+    <path d="M362 118 L356 332" stroke="#3D4644" stroke-width="1.5" opacity="0.7"/>
+  
+  </g>
+</svg>

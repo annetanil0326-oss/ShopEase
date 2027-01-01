@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450" width="600" height="450" role="img">
+  <defs>
+    <radialGradient id="studio" cx="50%" cy="42%" r="68%">
+      <stop offset="0%" stop-color="#FAFBF9"/>
+      <stop offset="100%" stop-color="#F2F4F2"/>
+    </radialGradient>
+    <linearGradient id="plinth" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.72"/>
+      <stop offset="100%" stop-color="#DFE3DF" stop-opacity="0.55"/>
+    </linearGradient>
+    <filter id="softShadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="16" stdDeviation="12" flood-color="#1A241E" flood-opacity="0.12"/>
+    </filter>
+    <filter id="lightShadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="8" stdDeviation="6" flood-color="#1A241E" flood-opacity="0.10"/>
+    </filter>
+  </defs>
+  <rect width="600" height="450" fill="url(#studio)"/>
+  <ellipse cx="300" cy="368" rx="190" ry="20" fill="#1C2820" opacity="0.06"/>
+  <rect x="85" y="346" width="430" height="22" rx="4" fill="url(#plinth)"/>
+  <rect x="85" y="346" width="430" height="2" fill="#FFFFFF" opacity="0.9"/>
+  <g filter="url(#softShadow)">
+    
+    <path d="M196 108 L260 88 Q300 120 340 88 L404 108 L452 246 L410 260 L376 174 L376 322 L224 322 L224 174 L190 260 L148 246 Z" fill="#D4C7B2"/>
+    <rect x="224" y="302" width="152" height="28" rx="4" fill="#BFB099"/>
+    <path d="M260 88 Q300 122 340 88 Q332 114 300 114 Q268 114 260 88 Z" fill="#B5A48B"/>
+    <rect x="410" y="236" width="42" height="22" transform="rotate(-18 431 247)" rx="3" fill="#BFB099"/>
+    <rect x="148" y="236" width="42" height="22" transform="rotate(18 169 247)" rx="3" fill="#BFB099"/>
+    <g stroke="#C2B39C" stroke-width="2" opacity="0.7">
+      <line x1="252" y1="130" x2="252" y2="296"/><line x1="276" y1="130" x2="276" y2="296"/>
+      <line x1="300" y1="130" x2="300" y2="296"/><line x1="324" y1="130" x2="324" y2="296"/>
+      <line x1="348" y1="130" x2="348" y2="296"/>
+    </g>
+  
+  </g>
+</svg>
