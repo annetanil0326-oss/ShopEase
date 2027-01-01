@@ -55,10 +55,10 @@ A clean, modern, frontend-only e-commerce storefront built for shoppers in India
 
 ## Deploying to GitHub Pages
 
-1. Push your repository to GitHub with `main` as the default branch.
+1. Push your repository to GitHub (supports `main` or `master`).
 2. Open **Settings → Pages** in your GitHub repository.
-3. Under **Build and deployment → Source**, choose **GitHub Actions**.
-4. The workflow in `.github/workflows/deploy.yml` runs automatically on every push to `main`, builds the Vite bundle into `dist/`, and publishes it to GitHub Pages.
+3. Under **Build and deployment → Source**, select **GitHub Actions** (do **not** choose *Deploy from a branch*, or GitHub Pages will serve raw `index.html` and fail to load `/src/main.tsx`).
+4. Go to the **Actions** tab, wait for **Deploy to GitHub Pages** to finish (or click **Run workflow** manually), then open your published site URL.
 
 ## Folder Structure
 
